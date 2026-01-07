@@ -1,0 +1,21 @@
+#define
+
+#include
+
+function 선언
+
+전역 변수
+
+main
+
+function 정의'
+
+
+---
+
+탭 위치 맞추기
+
+flag 로  cnt 세기 ->cnt ==1 일때 ;  sei(); 인터럽트 발생 ;; --> cnt++; 이면서  
+
+
+추가 

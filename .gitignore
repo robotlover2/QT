@@ -1,0 +1,12 @@
+6.8.2/
+Tools/
+dist/
+Docs/
+Examples/
+installerResources/
+Licenses/
+**/build-*/
+**/*.user
+**/*.a
+**/*.exe
+**/*.dll

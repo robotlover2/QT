@@ -1,0 +1,987 @@
+************************************* Invoked: È­ 3 25 15:10:04 2025
+[0] Arguments: D:\Users\82105\Downloads\qt-unified-windows-x86-4.3.0-online.exe
+[54] Operations sanity check succeeded.
+[55] Warning: "C:\Users\82105\AppData\Local\Temp\qt-unified-windows-x86-41234865.lock" ÆÄÀÏ Àá±İÀ» »ı¼ºÇÒ ¼ö ¾øÀ½: ÆÄÀÏÀÌ ÀÖ½À´Ï´Ù.
+ (0x00000050)
+[76] UnableToStart : ¼³Ä¡ °ü¸®ÀÚ¸¦ ½ÃÀÛÇÒ ¼ö ¾øÀ½ : ´Ù¸¥ qt-unified-windows-x86-4 ÀÎ½ºÅÏ½º°¡ ÀÌ¹Ì ½ÇÇà ÁßÀÔ´Ï´Ù. ¿Ï·áµÉ ¶§±îÁö ±â´Ù¸° ´ÙÀ½ ´İ°Å³ª ½Ã½ºÅÛÀ» ´Ù½Ã ½ÃÀÛÇÏ½Ê½Ã¿À.
+************************************* Invoked: È­ 3 25 15:15:24 2025
+[0] Arguments: D:\Users\82105\Downloads\qt-unified-windows-x86-4.3.0-online.exe
+[26] Operations sanity check succeeded.
+[31] Reading Qt Account settings from disk: "C:/Users/82105/AppData/Roaming/Qt/qtaccount.ini"
+[32] QtAccount information:
+[32] Login completed: false
+[32] Email: "a01050015766@gmail.com"
+[32] Total number of licenses: 0
+[32] Account type: 3
+[33] Language: ko-KR
+[6514] Login completed to Qt Account: "a01050015766@gmail.com"
+[8182] Saving licenses to file: "C:/Users/82105/AppData/Roaming/Qt/qtlicenses.ini"
+[8183] Saving Qt Account settings to file: "C:/Users/82105/AppData/Roaming/Qt/qtaccount.ini"
+[8589] "¼³Ä¡ ÀüÁ¦ Á¶°ÇÀ» È®ÀÎÇÏ¿´À¸¸ç ¼³Ä¡¸¦ ÁøÇàÇÒ ¼ö ÀÖ½À´Ï´Ù!" [ "success" ]
+[17545] ¸ŞÅ¸ Á¤º¸ ´Ù¿î·Îµå ÁØºñ Áß...
+[28587] ¿ø°İ ÀúÀå¼Ò¿¡¼­ ¸ŞÅ¸ Á¤º¸ °Ë»ö Áß...
+[36847] ¸ŞÅ¸ Á¤º¸ ÃßÃâ Áß...
+[39183] Warning: QFormBuilder was unable to create a custom widget of the class 'DefaultInstall'; defaulting to base class 'QWidget'.
+[41670] Warning: "qt.qt6.673.addons.qtinsighttracker.android_x86"¿¡ ´ëÇÑ ´©¶ôµÈ Á¾¼Ó¼º "qt.qt6.673.android_x86"À»(¸¦) Ã£À» ¼ö ¾ø½À´Ï´Ù.
+[41739] Warning: "qt.qt6.673.addons.qtinsighttracker.android_armv7"¿¡ ´ëÇÑ ´©¶ôµÈ Á¾¼Ó¼º "qt.qt6.673.android_armv7"À»(¸¦) Ã£À» ¼ö ¾ø½À´Ï´Ù.
+[41765] Warning: "qt.qt6.673.addons.qtinsighttracker.android_x86_64"¿¡ ´ëÇÑ ´©¶ôµÈ Á¾¼Ó¼º "qt.qt6.673.android_x86_64"À»(¸¦) Ã£À» ¼ö ¾ø½À´Ï´Ù.
+[41788] Warning: "qt.qt6.673.addons.qtinsighttracker.android_arm64_v8a"¿¡ ´ëÇÑ ´©¶ôµÈ Á¾¼Ó¼º "qt.qt6.673.android_arm64_v8a"À»(¸¦) Ã£À» ¼ö ¾ø½À´Ï´Ù.
+[46390] OverwriteTargetDirectory : °æ°í : ÆÄÀÏÀÌ ÀÌ¹Ì ÀÖ´Â ±âÁ¸ µğ·ºÅÍ¸®¸¦ ¼³Ä¡ µğ·ºÅä¸®·Î ¼±ÅÃÇÏ¼Ì½À´Ï´Ù.
+ÀÌ ¾ÖÇÃ¸®ÄÉÀÌ¼ÇÀ» Á¦°ÅÇÒ ¶§ µğ·ºÅä¸®°¡ ¿ÏÀüÈ÷ »èÁ¦µÇ¿À´Ï À¯ÀÇÇÏ½Ê½Ã¿À.
+¼³Ä¡°¡ ½ÇÆĞÇÒ ¼ö ÀÖÀ¸¹Ç·Î ÀÌ µğ·ºÅä¸®¿¡ ¼³Ä¡ÇÏ´Â °ÍÀº ±ÇÀåÇÏÁö ¾Ê½À´Ï´Ù.
+°è¼ÓÇÏ½Ã°Ú½À´Ï±î? Yes|No
+[85987] OverwriteTargetDirectory : °æ°í : ÆÄÀÏÀÌ ÀÌ¹Ì ÀÖ´Â ±âÁ¸ µğ·ºÅÍ¸®¸¦ ¼³Ä¡ µğ·ºÅä¸®·Î ¼±ÅÃÇÏ¼Ì½À´Ï´Ù.
+ÀÌ ¾ÖÇÃ¸®ÄÉÀÌ¼ÇÀ» Á¦°ÅÇÒ ¶§ µğ·ºÅä¸®°¡ ¿ÏÀüÈ÷ »èÁ¦µÇ¿À´Ï À¯ÀÇÇÏ½Ê½Ã¿À.
+¼³Ä¡°¡ ½ÇÆĞÇÒ ¼ö ÀÖÀ¸¹Ç·Î ÀÌ µğ·ºÅä¸®¿¡ ¼³Ä¡ÇÏ´Â °ÍÀº ±ÇÀåÇÏÁö ¾Ê½À´Ï´Ù.
+°è¼ÓÇÏ½Ã°Ú½À´Ï±î? Yes|No
+[197810] Installation space required: "2.32 GB" Temporary space required: "728.49 MB" Local repository size: "0.00 ¹ÙÀÌÆ®"
+[197813] Tmp and install directories are on the same volume. Volume mount point: "C:\\" Free space available: "38.84 GB"
+[198693] Saving uuid for: "a01050015766@gmail.com"
+[198701] backup  operation: Mkdir
+[198701] 	- arguments: C:/QT
+[198702] Done
+[198703] perform  operation: Mkdir
+[198703] 	- arguments: C:/QT
+[198704] Done
+[198705] ¼³Ä¡ ÁØºñ Áß...
+[198706] Install size: 14 components
+[198707] ÆĞÅ°Áö ´Ù¿î·Îµå Áß...
+[198716] ±¸¼º¿ä¼Ò Qt Maintenance Tool¿ë ¾ÆÄ«ÀÌºê "4.9.0-202503040828tqtc-installer-framework-Windows-Windows_11_22H2-MSVC2019-Windows-Windows_11_22H2-X86_64-QtInstaller-Static-build.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[200776] ±¸¼º¿ä¼Ò Qt Maintenance Tool¿ë ¾ÆÄ«ÀÌºê "4.9.0-202503040828tqtc-installer-framework-Windows-Windows_11_22H2-MSVC2019-Windows-Windows_11_22H2-X86_64-QtInstaller-Static-build.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[211312] ±¸¼º¿ä¼Ò Qt Maintenance Tool¿ë ¾ÆÄ«ÀÌºê "4.9.0-202503040828installer-changelog.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[214188] ±¸¼º¿ä¼Ò Qt Maintenance Tool¿ë ¾ÆÄ«ÀÌºê "4.9.0-202503040828installer-changelog.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[216465] ±¸¼º¿ä¼Ò Qt Maintenance Tool¿ë ¾ÆÄ«ÀÌºê "4.9.0-202503040828installer-resource.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[218616] ±¸¼º¿ä¼Ò Qt Maintenance Tool¿ë ¾ÆÄ«ÀÌºê "4.9.0-202503040828installer-resource.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[221137] ±¸¼º¿ä¼Ò Qt 3rd Party Licenses¿ë ¾ÆÄ«ÀÌºê "1.0.0-1Licenses.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[222960] ±¸¼º¿ä¼Ò Qt 3rd Party Licenses¿ë ¾ÆÄ«ÀÌºê "1.0.0-1Licenses.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[232717] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qt5-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[235457] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qt5-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[240003] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qdoc-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[242493] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qdoc-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[245969] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qmake-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[248371] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qmake-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[251870] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtassistant-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[254046] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtassistant-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[258960] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtconcurrent-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[261260] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtconcurrent-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[264342] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtcmake-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[267047] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtcmake-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[269657] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtcore-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[272024] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtcore-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[277238] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdbus-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[279368] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdbus-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[282220] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdesigner-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[284088] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdesigner-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[288087] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdistancefieldgenerator-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[290213] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdistancefieldgenerator-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[293018] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdoc-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[295149] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdoc-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[302588] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtgui-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[304620] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtgui-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[310828] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qthelp-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[313288] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qthelp-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[316270] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtlabsplatform-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[318423] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtlabsplatform-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[321718] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtlinguist-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[324260] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtlinguist-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[331434] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtnetwork-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[333716] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtnetwork-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[338005] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtopengl-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[341610] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtopengl-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[356271] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtplatformintegration-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[359432] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtplatformintegration-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[366379] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtprintsupport-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[368636] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtprintsupport-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[372937] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqml-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[375678] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqml-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[380924] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlcore-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[383184] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlcore-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[386419] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlmodels-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[388396] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlmodels-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[392240] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmltest-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[394566] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmltest-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[397802] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlworkerscript-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[400084] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlworkerscript-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[403201] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlxmllistmodel-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[405898] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtqmlxmllistmodel-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[409563] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtquick-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[412049] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtquick-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[446806] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtquickcontrols-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[449549] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtquickcontrols-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[464278] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtquickdialogs-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[466764] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtquickdialogs-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[471525] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtsql-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[474445] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtsql-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[478165] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtsvg-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[480735] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtsvg-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[484955] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttestlib-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[487490] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttestlib-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[491168] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtuitools-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[494294] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtuitools-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[498649] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtwidgets-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[501505] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtwidgets-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[534103] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtxml-documentation.zip.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[537432] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtxml-documentation.zip" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[542196] ±¸¼º¿ä¼Ò VCRedist for MSVC 2019 32bit¿ë ¾ÆÄ«ÀÌºê "2022-06-07vcredist_msvc2019_x86.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[544728] ±¸¼º¿ä¼Ò VCRedist for MSVC 2019 32bit¿ë ¾ÆÄ«ÀÌºê "2022-06-07vcredist_msvc2019_x86.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[553901] ±¸¼º¿ä¼Ò VCRedist for MSVC 2022 64bit¿ë ¾ÆÄ«ÀÌºê "2024-04-09vcredist_msvc2022_x64.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[556700] ±¸¼º¿ä¼Ò VCRedist for MSVC 2022 64bit¿ë ¾ÆÄ«ÀÌºê "2024-04-09vcredist_msvc2022_x64.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[569642] ±¸¼º¿ä¼Ò SDKTool¿ë ¾ÆÄ«ÀÌºê "16.0.0-0-202503130731qtcreator_sdktool.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[570996] ±¸¼º¿ä¼Ò SDKTool¿ë ¾ÆÄ«ÀÌºê "16.0.0-0-202503130731qtcreator_sdktool.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[573883] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtbase-examples-6.8.2.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[576354] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtbase-examples-6.8.2.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[581588] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdeclarative-examples-6.8.2.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[584244] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdeclarative-examples-6.8.2.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[591756] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdoc-examples-6.8.2.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[594493] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdoc-examples-6.8.2.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[611391] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttools-examples-6.8.2.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[614044] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttools-examples-6.8.2.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[617800] ±¸¼º¿ä¼Ò Qt 6.8.2¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838sha1s.txt.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[620084] ±¸¼º¿ä¼Ò Qt 6.8.2¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838sha1s.txt.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[622346] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "13.1.0-202407240918mingw1310.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[624636] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "13.1.0-202407240918mingw1310.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[671701] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[673796] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[707545] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[710055] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[713433] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[716518] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[782160] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[784386] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[797025] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[799641] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[803161] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[805779] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[809216] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838d3dcompiler_47-x64.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[811705] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838d3dcompiler_47-x64.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[815170] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838opengl32sw-64-mesa_11_2_2-signed_sha256.7z.sha1" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[817567] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit¿ë ¾ÆÄ«ÀÌºê "6.8.2-0-202501260838opengl32sw-64-mesa_11_2_2-signed_sha256.7z" ´Ù¿î·Îµå ÁßÀÔ´Ï´Ù.
+[823375] Qt Creator settings do not exist at old location, not moving.
+[823476] ±¸¼º¿ä¼Ò Qt Maintenance Tool ¼³Ä¡ Áß
+[823476] backup qt.tools.maintenance operation: Extract
+[823476] 	- arguments: installer://qt.tools.maintenance/4.9.0-202503040828installer-changelog.7z, C:/QT/dist
+[823476] Done
+[823477] perform qt.tools.maintenance operation: Extract
+[823477] 	- arguments: installer://qt.tools.maintenance/4.9.0-202503040828installer-changelog.7z, C:/QT/dist
+[823500] Done
+[823500] backup qt.tools.maintenance operation: Extract
+[823500] 	- arguments: installer://qt.tools.maintenance/4.9.0-202503040828installer-resource.7z, C:/QT
+[823500] Done
+[823500] perform qt.tools.maintenance operation: Extract
+[823500] 	- arguments: installer://qt.tools.maintenance/4.9.0-202503040828installer-resource.7z, C:/QT
+[823533] Done
+[823533] backup qt.tools.maintenance operation: Extract
+[823533] 	- arguments: installer://qt.tools.maintenance/4.9.0-202503040828tqtc-installer-framework-Windows-Windows_11_22H2-MSVC2019-Windows-Windows_11_22H2-X86_64-QtInstaller-Static-build.7z, C:/QT
+[823533] Done
+[823534] perform qt.tools.maintenance operation: Extract
+[823534] 	- arguments: installer://qt.tools.maintenance/4.9.0-202503040828tqtc-installer-framework-Windows-Windows_11_22H2-MSVC2019-Windows-Windows_11_22H2-X86_64-QtInstaller-Static-build.7z, C:/QT
+[826946] Done
+[826946] backup qt.tools.maintenance operation: CreateShortcut
+[826946] 	- arguments: C:/QT/MaintenanceTool.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/Uninstall Qt.lnk, --start-uninstaller
+[826946] Done
+[826948] perform qt.tools.maintenance operation: CreateShortcut
+[826948] 	- arguments: C:/QT/MaintenanceTool.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/Uninstall Qt.lnk, --start-uninstaller
+[827108] Done
+[827108] backup qt.tools.maintenance operation: CreateShortcut
+[827108] 	- arguments: C:/QT/MaintenanceTool.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/Qt Maintenance Tool.lnk, workingDirectory=C:/QT, --start-package-manager
+[827108] Done
+[827109] perform qt.tools.maintenance operation: CreateShortcut
+[827109] 	- arguments: C:/QT/MaintenanceTool.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/Qt Maintenance Tool.lnk, --start-package-manager
+[827171] Done
+[827179] ±¸¼º¿ä¼Ò Qt 3rd Party Licenses ¼³Ä¡ Áß
+[827180] backup qt.license.thirdparty operation: Extract
+[827180] 	- arguments: installer://qt.license.thirdparty/1.0.0-1Licenses.7z, C:/QT
+[827180] Done
+[827180] perform qt.license.thirdparty operation: Extract
+[827180] 	- arguments: installer://qt.license.thirdparty/1.0.0-1Licenses.7z, C:/QT
+[827217] Done
+[827240] ±¸¼º¿ä¼Ò Qt License LGPL ¼³Ä¡ Áß
+[827242] backup qt.license.lgpl operation: License
+[827242] 	- arguments:
+[827242] Done
+[827242] perform qt.license.lgpl operation: License
+[827242] 	- arguments:
+[827249] Done
+[827286] ±¸¼º¿ä¼Ò Qt 6.8.2 Documentation ¼³Ä¡ Áß
+[827287] backup qt.qt6.682.doc operation: Extract
+[827287] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qdoc-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[827287] Done
+[827294] perform qt.qt6.682.doc operation: Extract
+[827294] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qdoc-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[827542] Done
+[827543] backup qt.qt6.682.doc operation: Extract
+[827543] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qmake-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[827543] Done
+[827543] perform qt.qt6.682.doc operation: Extract
+[827543] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qmake-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[827647] Done
+[827648] backup qt.qt6.682.doc operation: Extract
+[827648] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qt5-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[827648] Done
+[827648] perform qt.qt6.682.doc operation: Extract
+[827648] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qt5-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828027] Done
+[828028] backup qt.qt6.682.doc operation: Extract
+[828028] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtassistant-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828028] Done
+[828029] perform qt.qt6.682.doc operation: Extract
+[828029] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtassistant-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828180] Done
+[828180] backup qt.qt6.682.doc operation: Extract
+[828180] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtcmake-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828180] Done
+[828181] perform qt.qt6.682.doc operation: Extract
+[828181] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtcmake-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828291] Done
+[828292] backup qt.qt6.682.doc operation: Extract
+[828292] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtconcurrent-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828292] Done
+[828292] perform qt.qt6.682.doc operation: Extract
+[828292] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtconcurrent-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828407] Done
+[828409] backup qt.qt6.682.doc operation: Extract
+[828409] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtcore-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[828409] Done
+[828409] perform qt.qt6.682.doc operation: Extract
+[828409] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtcore-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[831332] Done
+[831333] backup qt.qt6.682.doc operation: Extract
+[831333] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdbus-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[831333] Done
+[831334] perform qt.qt6.682.doc operation: Extract
+[831334] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdbus-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[831613] Done
+[831613] backup qt.qt6.682.doc operation: Extract
+[831613] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdesigner-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[831613] Done
+[831614] perform qt.qt6.682.doc operation: Extract
+[831614] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdesigner-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[832263] Done
+[832264] backup qt.qt6.682.doc operation: Extract
+[832264] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdistancefieldgenerator-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[832264] Done
+[832264] perform qt.qt6.682.doc operation: Extract
+[832264] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdistancefieldgenerator-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[832340] Done
+[832340] backup qt.qt6.682.doc operation: Extract
+[832340] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdoc-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[832340] Done
+[832347] perform qt.qt6.682.doc operation: Extract
+[832347] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtdoc-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[833577] Done
+[833578] backup qt.qt6.682.doc operation: Extract
+[833578] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtgui-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[833578] Done
+[833579] perform qt.qt6.682.doc operation: Extract
+[833579] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtgui-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[835802] Done
+[835802] backup qt.qt6.682.doc operation: Extract
+[835802] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qthelp-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[835802] Done
+[835803] perform qt.qt6.682.doc operation: Extract
+[835803] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qthelp-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[836043] Done
+[836043] backup qt.qt6.682.doc operation: Extract
+[836043] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtlabsplatform-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[836043] Done
+[836044] perform qt.qt6.682.doc operation: Extract
+[836044] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtlabsplatform-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[836263] Done
+[836264] backup qt.qt6.682.doc operation: Extract
+[836264] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtlinguist-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[836264] Done
+[836265] perform qt.qt6.682.doc operation: Extract
+[836265] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtlinguist-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[836506] Done
+[836506] backup qt.qt6.682.doc operation: Extract
+[836506] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtnetwork-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[836506] Done
+[836506] perform qt.qt6.682.doc operation: Extract
+[836506] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtnetwork-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837044] Done
+[837045] backup qt.qt6.682.doc operation: Extract
+[837045] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtopengl-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837045] Done
+[837045] perform qt.qt6.682.doc operation: Extract
+[837045] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtopengl-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837336] Done
+[837336] backup qt.qt6.682.doc operation: Extract
+[837336] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtplatformintegration-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837336] Done
+[837337] perform qt.qt6.682.doc operation: Extract
+[837337] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtplatformintegration-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837402] Done
+[837402] backup qt.qt6.682.doc operation: Extract
+[837402] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtprintsupport-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837402] Done
+[837402] perform qt.qt6.682.doc operation: Extract
+[837402] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtprintsupport-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837531] Done
+[837531] backup qt.qt6.682.doc operation: Extract
+[837531] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqml-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[837531] Done
+[837531] perform qt.qt6.682.doc operation: Extract
+[837531] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqml-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838265] Done
+[838266] backup qt.qt6.682.doc operation: Extract
+[838266] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlcore-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838266] Done
+[838266] perform qt.qt6.682.doc operation: Extract
+[838266] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlcore-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838385] Done
+[838385] backup qt.qt6.682.doc operation: Extract
+[838385] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlmodels-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838385] Done
+[838385] perform qt.qt6.682.doc operation: Extract
+[838385] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlmodels-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838532] Done
+[838534] backup qt.qt6.682.doc operation: Extract
+[838534] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmltest-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838534] Done
+[838534] perform qt.qt6.682.doc operation: Extract
+[838534] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmltest-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838625] Done
+[838626] backup qt.qt6.682.doc operation: Extract
+[838626] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlworkerscript-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838626] Done
+[838626] perform qt.qt6.682.doc operation: Extract
+[838626] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlworkerscript-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838702] Done
+[838734] backup qt.qt6.682.doc operation: Extract
+[838734] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlxmllistmodel-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838734] Done
+[838734] perform qt.qt6.682.doc operation: Extract
+[838734] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtqmlxmllistmodel-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838824] Done
+[838826] backup qt.qt6.682.doc operation: Extract
+[838826] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtquick-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[838826] Done
+[838826] perform qt.qt6.682.doc operation: Extract
+[838826] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtquick-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[841627] Done
+[841628] backup qt.qt6.682.doc operation: Extract
+[841628] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtquickcontrols-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[841628] Done
+[841629] perform qt.qt6.682.doc operation: Extract
+[841629] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtquickcontrols-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[843833] Done
+[843834] backup qt.qt6.682.doc operation: Extract
+[843834] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtquickdialogs-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[843834] Done
+[843834] perform qt.qt6.682.doc operation: Extract
+[843834] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtquickdialogs-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[843969] Done
+[843971] backup qt.qt6.682.doc operation: Extract
+[843971] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtsql-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[843971] Done
+[843972] perform qt.qt6.682.doc operation: Extract
+[843972] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtsql-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844287] Done
+[844288] backup qt.qt6.682.doc operation: Extract
+[844288] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtsvg-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844288] Done
+[844288] perform qt.qt6.682.doc operation: Extract
+[844288] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtsvg-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844388] Done
+[844390] backup qt.qt6.682.doc operation: Extract
+[844390] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qttestlib-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844390] Done
+[844390] perform qt.qt6.682.doc operation: Extract
+[844390] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qttestlib-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844532] Done
+[844534] backup qt.qt6.682.doc operation: Extract
+[844534] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtuitools-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844534] Done
+[844535] perform qt.qt6.682.doc operation: Extract
+[844535] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtuitools-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844620] Done
+[844620] backup qt.qt6.682.doc operation: Extract
+[844620] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtwidgets-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[844620] Done
+[844621] perform qt.qt6.682.doc operation: Extract
+[844621] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtwidgets-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[847420] Done
+[847420] backup qt.qt6.682.doc operation: Extract
+[847420] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtxml-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[847420] Done
+[847422] perform qt.qt6.682.doc operation: Extract
+[847422] 	- arguments: installer://qt.qt6.682.doc/6.8.2-0-202501260838qtxml-documentation.zip, C:/QT/Docs/Qt-6.8.2
+[847663] Done
+[847669] ±¸¼º¿ä¼Ò VCRedist for MSVC 2019 32bit ¼³Ä¡ Áß
+[847670] backup qt.tools.vcredist_msvc2019_x86 operation: Extract
+[847670] 	- arguments: installer://qt.tools.vcredist_msvc2019_x86/2022-06-07vcredist_msvc2019_x86.7z, C:/QT
+[847670] Done
+[847670] perform qt.tools.vcredist_msvc2019_x86 operation: Extract
+[847670] 	- arguments: installer://qt.tools.vcredist_msvc2019_x86/2022-06-07vcredist_msvc2019_x86.7z, C:/QT
+[849908] Done
+[849914] ±¸¼º¿ä¼Ò VCRedist for MSVC 2022 64bit ¼³Ä¡ Áß
+[849914] backup qt.tools.vcredist_msvc2022_x64 operation: Extract
+[849914] 	- arguments: installer://qt.tools.vcredist_msvc2022_x64/2024-04-09vcredist_msvc2022_x64.7z, C:/QT
+[849914] Done
+[849914] perform qt.tools.vcredist_msvc2022_x64 operation: Extract
+[849914] 	- arguments: installer://qt.tools.vcredist_msvc2022_x64/2024-04-09vcredist_msvc2022_x64.7z, C:/QT
+[854063] Done
+[854069] ±¸¼º¿ä¼Ò SDKTool ¼³Ä¡ Áß
+[854070] backup qt.tools.qtcreator operation: Extract
+[854070] 	- arguments: installer://qt.tools.qtcreator/16.0.0-0-202503130731qtcreator_sdktool.7z, C:/QT/Tools/sdktool/bin
+[854070] Done
+[854070] perform qt.tools.qtcreator operation: Extract
+[854070] 	- arguments: installer://qt.tools.qtcreator/16.0.0-0-202503130731qtcreator_sdktool.7z, C:/QT/Tools/sdktool/bin
+[854370] Done
+[854371] backup qt.tools.qtcreator operation: Settings
+[854371] 	- arguments: path=C:/QT//Tools/sdktool/share/qtcreator/QtProject/QtCreator.ini, method=set, key=Updater/MaintenanceTool, value=C:/QT/MaintenanceTool.exe
+[854371] Done
+[854371] perform qt.tools.qtcreator operation: Settings
+[854372] 	- arguments: path=C:/QT//Tools/sdktool/share/qtcreator/QtProject/QtCreator.ini, method=set, key=Updater/MaintenanceTool, value=C:/QT/MaintenanceTool.exe
+[854391] Done
+[854392] backup qt.tools.qtcreator operation: Settings
+[854392] 	- arguments: path=C:/QT//Tools/sdktool/share/qtcreator/QtProject/QtCreator.ini, method=add_array_value, key=Plugins/ForceEnabled, value=UpdateInfo
+[854392] Done
+[854392] perform qt.tools.qtcreator operation: Settings
+[854392] 	- arguments: path=C:/QT//Tools/sdktool/share/qtcreator/QtProject/QtCreator.ini, method=add_array_value, key=Plugins/ForceEnabled, value=UpdateInfo
+[854473] Done
+[854481] ±¸¼º¿ä¼Ò Qt 6.8.2 Examples ¼³Ä¡ Áß
+[854481] backup qt.qt6.682.examples operation: Extract
+[854482] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qtbase-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[854482] Done
+[854482] perform qt.qt6.682.examples operation: Extract
+[854482] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qtbase-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[859990] Done
+[859990] backup qt.qt6.682.examples operation: Extract
+[859990] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qtdeclarative-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[859990] Done
+[859990] perform qt.qt6.682.examples operation: Extract
+[859990] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qtdeclarative-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[868906] Done
+[868907] backup qt.qt6.682.examples operation: Extract
+[868907] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qtdoc-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[868907] Done
+[868907] perform qt.qt6.682.examples operation: Extract
+[868907] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qtdoc-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[880835] Done
+[880836] backup qt.qt6.682.examples operation: Extract
+[880836] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qttools-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[880836] Done
+[880836] perform qt.qt6.682.examples operation: Extract
+[880836] 	- arguments: installer://qt.qt6.682.examples/6.8.2-0-202501260838qttools-examples-6.8.2.7z, C:/QT/Examples/Qt-6.8.2
+[881614] Done
+[881614] backup qt.qt6.682.examples operation: Settings
+[881614] 	- arguments: path=C:/QT//Tools/sdktool/share/qtcreator/QtProject/QtCreator.ini, method=add_array_value, key=Help/InstalledExamples, value=Qt6 6.8.2|C:/QT/Docs/Qt-6.8.2|C:/QT/Examples/Qt-6.8.2/
+[881614] Done
+[881614] perform qt.qt6.682.examples operation: Settings
+[881614] 	- arguments: path=C:/QT//Tools/sdktool/share/qtcreator/QtProject/QtCreator.ini, method=add_array_value, key=Help/InstalledExamples, value=Qt6 6.8.2|C:/QT/Docs/Qt-6.8.2|C:/QT/Examples/Qt-6.8.2/
+[881633] Done
+[881643] ±¸¼º¿ä¼Ò Qt 6.8.2 ¼³Ä¡ Áß
+[881644] backup qt.qt6.682 operation: Extract
+[881644] 	- arguments: installer://qt.qt6.682/6.8.2-0-202501260838sha1s.txt.7z, C:/QT/6.8.2
+[881644] Done
+[881655] perform qt.qt6.682 operation: Extract
+[881655] 	- arguments: installer://qt.qt6.682/6.8.2-0-202501260838sha1s.txt.7z, C:/QT/6.8.2
+[881680] Done
+[881686] ±¸¼º¿ä¼Ò MinGW 13.1.0 64-bit ¼³Ä¡ Áß
+[881686] backup qt.tools.win64_mingw1310 operation: Extract
+[881686] 	- arguments: installer://qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z, C:/QT
+[881686] Done
+[881687] perform qt.tools.win64_mingw1310 operation: Extract
+[881687] 	- arguments: installer://qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z, C:/QT
+[949474] Done
+[949474] backup qt.tools.win64_mingw1310 operation: Execute
+[949474] 	- arguments: {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc, --name, MinGW 13.1.0 64-bit for C, --path, C:/QT/Tools/mingw1310_64/bin/gcc.exe, --abi, x86-windows-msys-pe-64bit, --language, C, --supportedAbis, x86-windows-msys-pe-64bit, UNDOEXECUTE, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc
+[949474] Done
+[949474] perform qt.tools.win64_mingw1310 operation: Execute
+[949474] 	- arguments: {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc, --name, MinGW 13.1.0 64-bit for C, --path, C:/QT/Tools/mingw1310_64/bin/gcc.exe, --abi, x86-windows-msys-pe-64bit, --language, C, --supportedAbis, x86-windows-msys-pe-64bit, UNDOEXECUTE, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc
+[949647] C:/QT\\/Tools/sdktool\\bin\\sdktool.exe" started, arguments: "addTC --id ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc --name MinGW 13.1.0 64-bit for C --path C:/QT/Tools/mingw1310_64/bin/gcc.exe --abi x86-windows-msys-pe-64bit --language C --supportedAbis x86-windows-msys-pe-64bit
+[949729] Done
+[949729] backup qt.tools.win64_mingw1310 operation: Execute
+[949729] 	- arguments: {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++, --name, MinGW 13.1.0 64-bit for C++, --path, C:/QT/Tools/mingw1310_64/bin/g++.exe, --abi, x86-windows-msys-pe-64bit, --language, Cxx, --supportedAbis, x86-windows-msys-pe-64bit, UNDOEXECUTE, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++
+[949729] Done
+[949730] perform qt.tools.win64_mingw1310 operation: Execute
+[949730] 	- arguments: {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++, --name, MinGW 13.1.0 64-bit for C++, --path, C:/QT/Tools/mingw1310_64/bin/g++.exe, --abi, x86-windows-msys-pe-64bit, --language, Cxx, --supportedAbis, x86-windows-msys-pe-64bit, UNDOEXECUTE, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmTC, --id, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++
+[949755] C:/QT\\/Tools/sdktool\\bin\\sdktool.exe" started, arguments: "addTC --id ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++ --name MinGW 13.1.0 64-bit for C++ --path C:/QT/Tools/mingw1310_64/bin/g++.exe --abi x86-windows-msys-pe-64bit --language Cxx --supportedAbis x86-windows-msys-pe-64bit
+[949842] Done
+[949843] backup qt.tools.win64_mingw1310 operation: Execute
+[949843] 	- arguments: {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addDebugger, --id, Debugger.qt.tools.win64_mingw1310, --name, GNU gdb 13.1.0 64-bit, --binary, C:/QT/Tools/mingw1310_64/bin/gdb.exe, --abis, x86-windows-msys-pe-64bit, --engine, 1, UNDOEXECUTE, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmDebugger, --id, Debugger.qt.tools.win64_mingw1310
+[949843] Done
+[949843] perform qt.tools.win64_mingw1310 operation: Execute
+[949843] 	- arguments: {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addDebugger, --id, Debugger.qt.tools.win64_mingw1310, --name, GNU gdb 13.1.0 64-bit, --binary, C:/QT/Tools/mingw1310_64/bin/gdb.exe, --abis, x86-windows-msys-pe-64bit, --engine, 1, UNDOEXECUTE, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmDebugger, --id, Debugger.qt.tools.win64_mingw1310
+[949864] C:/QT\\/Tools/sdktool\\bin\\sdktool.exe" started, arguments: "addDebugger --id Debugger.qt.tools.win64_mingw1310 --name GNU gdb 13.1.0 64-bit --binary C:/QT/Tools/mingw1310_64/bin/gdb.exe --abis x86-windows-msys-pe-64bit --engine 1
+[949949] Done
+[949949] backup qt.tools.win64_mingw1310 operation: Execute
+[949949] 	- arguments: {0,4}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addKeys, android, MakeExtraSearchDirectory, QString:C:/QT/Tools/mingw1310_64/bin
+[949949] Done
+[949951] perform qt.tools.win64_mingw1310 operation: Execute
+[949951] 	- arguments: {0,4}, C:/QT\/Tools/sdktool\bin\sdktool.exe, addKeys, android, MakeExtraSearchDirectory, QString:C:/QT/Tools/mingw1310_64/bin
+[949973] C:/QT\\/Tools/sdktool\\bin\\sdktool.exe" started, arguments: "addKeys android MakeExtraSearchDirectory QString:C:/QT/Tools/mingw1310_64/bin
+[950039] Done
+[950048] backup qt.qt6.682.win64_mingw operation: Extract
+[950048] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838d3dcompiler_47-x64.7z, C:/QT/6.8.2/mingw_64/bin
+[950048] Done
+[950050] perform qt.qt6.682.win64_mingw operation: Extract
+[950050] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838d3dcompiler_47-x64.7z, C:/QT/6.8.2/mingw_64/bin
+[950354] Done
+[950354] backup qt.qt6.682.win64_mingw operation: Extract
+[950354] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z, C:/QT/6.8.2/mingw_64/bin
+[950354] Done
+[950355] perform qt.qt6.682.win64_mingw operation: Extract
+[950355] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z, C:/QT/6.8.2/mingw_64/bin
+[950531] Done
+[950536] backup qt.qt6.682.win64_mingw operation: Extract
+[950536] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838opengl32sw-64-mesa_11_2_2-signed_sha256.7z, C:/QT/6.8.2/mingw_64/bin
+[950536] Done
+[950537] perform qt.qt6.682.win64_mingw operation: Extract
+[950537] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838opengl32sw-64-mesa_11_2_2-signed_sha256.7z, C:/QT/6.8.2/mingw_64/bin
+[951694] Done
+[951694] backup qt.qt6.682.win64_mingw operation: Extract
+[951694] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[951694] Done
+[951694] perform qt.qt6.682.win64_mingw operation: Extract
+[951694] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[966611] Done
+[966611] backup qt.qt6.682.win64_mingw operation: Extract
+[966611] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[966611] Done
+[966612] perform qt.qt6.682.win64_mingw operation: Extract
+[966612] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[998760] Done
+[998765] backup qt.qt6.682.win64_mingw operation: Extract
+[998765] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[998765] Done
+[998766] perform qt.qt6.682.win64_mingw operation: Extract
+[998766] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[999121] Done
+[999121] backup qt.qt6.682.win64_mingw operation: Extract
+[999121] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[999121] Done
+[999122] perform qt.qt6.682.win64_mingw operation: Extract
+[999122] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[1004747] Done
+[1004748] backup qt.qt6.682.win64_mingw operation: Extract
+[1004748] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[1004748] Done
+[1004748] perform qt.qt6.682.win64_mingw operation: Extract
+[1004748] 	- arguments: installer://qt.qt6.682.win64_mingw/6.8.2-0-202501260838qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z, C:/QT/6.8.2/mingw_64
+[1005761] Done
+[1005761] backup qt.qt6.682.win64_mingw operation: ConsumeOutput
+[1005761] 	- arguments: qt.qt6.682.win64_mingw_qmakeoutput, C:/QT/6.8.2/mingw_64/bin/qmake.exe, -query
+[1005761] Done
+[1005761] perform qt.qt6.682.win64_mingw operation: ConsumeOutput
+[1005761] 	- arguments: qt.qt6.682.win64_mingw_qmakeoutput, C:/QT/6.8.2/mingw_64/bin/qmake.exe, -query
+[1006066] Done
+[1006068] backup qt.qt6.682.win64_mingw operation: QtPatch
+[1006068] 	- arguments: windows, C:/QT/6.8.2/mingw_64, qt5-no-bin-patch, QmakeOutputInstallerKey=qt.qt6.682.win64_mingw_qmakeoutput
+[1006068] Done
+[1006068] perform qt.qt6.682.win64_mingw operation: QtPatch
+[1006068] 	- arguments: windows, C:/QT/6.8.2/mingw_64, qt5-no-bin-patch, QmakeOutputInstallerKey=qt.qt6.682.win64_mingw_qmakeoutput
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Xml.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Widgets.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Test.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Sql.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6PrintSupport.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Platform.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6OpenGLWidgets.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6OpenGL.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Network.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Gui.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6DBus.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Core.pc'
+[1006098] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Concurrent.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickWidgets.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickVectorImage.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickTest.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickTemplates2.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickLayouts.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickDialogs2Utils.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickDialogs2QuickImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickDialogs2.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2WindowsStyleImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2UniversalStyleImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Universal.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2MaterialStyleImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Material.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Impl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2ImagineStyleImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Imagine.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2FusionStyleImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Fusion.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2FluentWinUI3StyleImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2BasicStyleImpl.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Basic.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Quick.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlXmlListModel.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlWorkerScript.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlNetwork.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlModels.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlMeta.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlLocalStorage.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlIntegration.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlCore.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlCompiler.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlAssetDownloader.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Qml.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsWavefrontMesh.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsSharedImage.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsSettings.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsQmlModels.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsPlatform.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsFolderListModel.pc'
+[1006120] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsAnimation.pc'
+[1006126] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6SvgWidgets.pc'
+[1006126] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Svg.pc'
+[1006127] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6UiTools.pc'
+[1006127] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6UiPlugin.pc'
+[1006127] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Linguist.pc'
+[1006127] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Help.pc'
+[1006127] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Designer.pc'
+[1006236] Done
+[1006237] backup qt.qt6.682.win64_mingw operation: AppendFile
+[1006237] 	- arguments: C:\QT\6.8.2\mingw_64\bin\qtenv2.bat, @echo off
+echo Setting up environment for Qt usage...
+set PATH=C:\QT\6.8.2\mingw_64\bin;C:\QT\Tools\mingw1310_64\bin;%PATH%
+cd /D C:\QT\6.8.2\mingw_64
+
+[1006237] Done
+[1006238] perform qt.qt6.682.win64_mingw operation: AppendFile
+[1006238] 	- arguments: C:\QT\6.8.2\mingw_64\bin\qtenv2.bat, @echo off
+echo Setting up environment for Qt usage...
+set PATH=C:\QT\6.8.2\mingw_64\bin;C:\QT\Tools\mingw1310_64\bin;%PATH%
+cd /D C:\QT\6.8.2\mingw_64
+
+[1006240] Done
+[1006240] backup qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006240] 	- arguments: C:\Windows\system32\cmd.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Qt 6.8.2 (MinGW 13.1.0 64-bit).lnk, /A /Q /K C:\QT\6.8.2\mingw_64\bin\qtenv2.bat
+[1006240] Done
+[1006241] perform qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006241] 	- arguments: C:\Windows\system32\cmd.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Qt 6.8.2 (MinGW 13.1.0 64-bit).lnk, /A /Q /K C:\QT\6.8.2\mingw_64\bin\qtenv2.bat
+[1006340] Done
+[1006343] backup qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006343] 	- arguments: C:\QT\6.8.2\mingw_64/bin/assistant.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Assistant 6.8.2 (MinGW 13.1.0 64-bit).lnk
+[1006343] Done
+[1006343] perform qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006343] 	- arguments: C:\QT\6.8.2\mingw_64/bin/assistant.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Assistant 6.8.2 (MinGW 13.1.0 64-bit).lnk
+[1006422] Done
+[1006423] backup qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006423] 	- arguments: C:\QT\6.8.2\mingw_64/bin/designer.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Designer 6.8.2 (MinGW 13.1.0 64-bit).lnk
+[1006423] Done
+[1006423] perform qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006423] 	- arguments: C:\QT\6.8.2\mingw_64/bin/designer.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Designer 6.8.2 (MinGW 13.1.0 64-bit).lnk
+[1006509] Done
+[1006510] backup qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006510] 	- arguments: C:\QT\6.8.2\mingw_64/bin/linguist.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Linguist 6.8.2 (MinGW 13.1.0 64-bit).lnk
+[1006510] Done
+[1006511] perform qt.qt6.682.win64_mingw operation: CreateShortcut
+[1006511] 	- arguments: C:\QT\6.8.2\mingw_64/bin/linguist.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt/6.8.2/MinGW 13.1.0 (64-bit)/Linguist 6.8.2 (MinGW 13.1.0 64-bit).lnk
+[1006596] Done
+[1006596] backup qt.qt6.682.win64_mingw operation: Execute
+[1006597] 	- arguments: C:/QT\/Tools/sdktool\bin\sdktool.exe, addQt, --id, qt.qt6.682.win64_mingw, --name, Qt %{Qt:Version} MinGW 64-bit, --type, Qt4ProjectManager.QtVersion.Desktop, --qmake, C:/QT/6.8.2/mingw_64/bin/qmake.exe, UNDOEXECUTE, {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmQt, --id, qt.qt6.682.win64_mingw
+[1006597] Done
+[1006598] perform qt.qt6.682.win64_mingw operation: Execute
+[1006599] 	- arguments: C:/QT\/Tools/sdktool\bin\sdktool.exe, addQt, --id, qt.qt6.682.win64_mingw, --name, Qt %{Qt:Version} MinGW 64-bit, --type, Qt4ProjectManager.QtVersion.Desktop, --qmake, C:/QT/6.8.2/mingw_64/bin/qmake.exe, UNDOEXECUTE, {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmQt, --id, qt.qt6.682.win64_mingw
+[1006619] C:/QT\\/Tools/sdktool\\bin\\sdktool.exe" started, arguments: "addQt --id qt.qt6.682.win64_mingw --name Qt %{Qt:Version} MinGW 64-bit --type Qt4ProjectManager.QtVersion.Desktop --qmake C:/QT/6.8.2/mingw_64/bin/qmake.exe
+[1006697] Done
+[1006697] backup qt.qt6.682.win64_mingw operation: Execute
+[1006697] 	- arguments: C:/QT\/Tools/sdktool\bin\sdktool.exe, addKit, --id, qt.qt6.682.win64_mingw_kit, --name, Desktop Qt %{Qt:Version} MinGW 64-bit, --Ctoolchain, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc, --Cxxtoolchain, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++, --qt, qt.qt6.682.win64_mingw, --debuggerid, Debugger.qt.tools.win64_mingw1310, --devicetype, Desktop, UNDOEXECUTE, {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmKit, --id, qt.qt6.682.win64_mingw_kit
+[1006697] Done
+[1006698] perform qt.qt6.682.win64_mingw operation: Execute
+[1006698] 	- arguments: C:/QT\/Tools/sdktool\bin\sdktool.exe, addKit, --id, qt.qt6.682.win64_mingw_kit, --name, Desktop Qt %{Qt:Version} MinGW 64-bit, --Ctoolchain, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc, --Cxxtoolchain, ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++, --qt, qt.qt6.682.win64_mingw, --debuggerid, Debugger.qt.tools.win64_mingw1310, --devicetype, Desktop, UNDOEXECUTE, {0,2}, C:/QT\/Tools/sdktool\bin\sdktool.exe, rmKit, --id, qt.qt6.682.win64_mingw_kit
+[1006719] C:/QT\\/Tools/sdktool\\bin\\sdktool.exe" started, arguments: "addKit --id qt.qt6.682.win64_mingw_kit --name Desktop Qt %{Qt:Version} MinGW 64-bit --Ctoolchain ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.gcc --Cxxtoolchain ProjectExplorer.ToolChain.Mingw:qt.tools.win64_mingw1310.g++ --qt qt.qt6.682.win64_mingw --debuggerid Debugger.qt.tools.win64_mingw1310 --devicetype Desktop
+[1006791] Done
+[1006791] backup qt.qt6.682.win64_mingw operation: QtPatch
+[1006791] 	- arguments: windows, C:/QT/6.8.2/mingw_64, QmakeOutputInstallerKey=qt.qt6.682.win64_mingw_qmakeoutput, oldQtPath=/Users/qt/work/install, qt5-no-bin-patch
+[1006791] Done
+[1006792] perform qt.qt6.682.win64_mingw operation: QtPatch
+[1006792] 	- arguments: windows, C:/QT/6.8.2/mingw_64, QmakeOutputInstallerKey=qt.qt6.682.win64_mingw_qmakeoutput, oldQtPath=/Users/qt/work/install, qt5-no-bin-patch
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Xml.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Widgets.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Test.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Sql.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6PrintSupport.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Platform.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6OpenGLWidgets.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6OpenGL.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Network.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Gui.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6DBus.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Core.pc'
+[1006826] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Concurrent.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickWidgets.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickVectorImage.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickTest.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickTemplates2.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickLayouts.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickDialogs2Utils.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickDialogs2QuickImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickDialogs2.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2WindowsStyleImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2UniversalStyleImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Universal.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2MaterialStyleImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Material.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Impl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2ImagineStyleImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Imagine.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2FusionStyleImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Fusion.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2FluentWinUI3StyleImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2BasicStyleImpl.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2Basic.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QuickControls2.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Quick.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlXmlListModel.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlWorkerScript.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlNetwork.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlModels.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlMeta.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlLocalStorage.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlIntegration.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlCore.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlCompiler.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6QmlAssetDownloader.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Qml.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsWavefrontMesh.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsSharedImage.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsSettings.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsQmlModels.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsPlatform.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsFolderListModel.pc'
+[1006848] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6LabsAnimation.pc'
+[1006855] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6SvgWidgets.pc'
+[1006855] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Svg.pc'
+[1006856] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6UiTools.pc'
+[1006856] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6UiPlugin.pc'
+[1006856] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Linguist.pc'
+[1006856] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Help.pc'
+[1006856] QtPatchOperation::getFilteredContent match: 'C:/QT/6.8.2/mingw_64/lib/pkgconfig/Qt6Designer.pc'
+[1006974] Done
+[1006975] backup qt.qt6.682.win64_mingw operation: Settings
+[1006975] 	- arguments: path=C:/QT/6.8.2/mingw_64/bin/qt.conf, method=set, key=Paths/Prefix, value=..
+[1006975] Done
+[1006975] perform qt.qt6.682.win64_mingw operation: Settings
+[1006975] 	- arguments: path=C:/QT/6.8.2/mingw_64/bin/qt.conf, method=set, key=Paths/Prefix, value=..
+[1007003] Done
+[1007003] backup qt.qt6.682.win64_mingw operation: Settings
+[1007003] 	- arguments: path=C:/QT/6.8.2/mingw_64/bin/qt.conf, method=set, key=Paths/Examples, value=../../Examples/Qt-6.8.2
+[1007003] Done
+[1007004] perform qt.qt6.682.win64_mingw operation: Settings
+[1007004] 	- arguments: path=C:/QT/6.8.2/mingw_64/bin/qt.conf, method=set, key=Paths/Examples, value=../../Examples/Qt-6.8.2
+[1007027] Done
+[1007028] backup qt.qt6.682.win64_mingw operation: Settings
+[1007028] 	- arguments: path=C:/QT/6.8.2/mingw_64/bin/qt.conf, method=set, key=Paths/Documentation, value=../../Docs/Qt-6.8.2
+[1007028] Done
+[1007028] perform qt.qt6.682.win64_mingw operation: Settings
+[1007028] 	- arguments: path=C:/QT/6.8.2/mingw_64/bin/qt.conf, method=set, key=Paths/Documentation, value=../../Docs/Qt-6.8.2
+[1007053] Done
+[1007053] backup qt.qt6.682.win64_mingw operation: LineReplace
+[1007053] 	- arguments: C:/QT/6.8.2/mingw_64/mkspecs/qconfig.pri, QT_EDITION =, QT_EDITION = OpenSource
+[1007053] Done
+[1007053] perform qt.qt6.682.win64_mingw operation: LineReplace
+[1007053] 	- arguments: C:/QT/6.8.2/mingw_64/mkspecs/qconfig.pri, QT_EDITION =, QT_EDITION = OpenSource
+[1007055] Done
+[1007055] backup qt.qt6.682.win64_mingw operation: LineReplace
+[1007055] 	- arguments: C:/QT/6.8.2/mingw_64/mkspecs/qconfig.pri, QT_LICHECK = licheck.exe, QT_LICHECK =
+[1007055] Done
+[1007055] perform qt.qt6.682.win64_mingw operation: LineReplace
+[1007055] 	- arguments: C:/QT/6.8.2/mingw_64/mkspecs/qconfig.pri, QT_LICHECK = licheck.exe, QT_LICHECK =
+[1007057] Done
+[1007070] Got a replacement installer base binary: "C:/QT/installerbase.exe"
+[1007071] Writing maintenance tool: "C:/QT/MaintenanceTool.exe.new"
+[1007073] À¯Áö º¸¼ö µµ±¸¸¦ ¾²´Â ÁßÀÔ´Ï´Ù.
+[1007738] Wrote permissions for maintenance tool.
+[1007739] Wrote the binary with the new replacement.
+[1007752] Removed installer base binary "C:/QT/installerbase.exe" after updating the maintenance tool.
+[1008068] Maintenance tool hard restart: false.
+[1008110] ¼³Ä¡°¡ ¿Ï·áµÇ¾ú½À´Ï´Ù!
+************************************* Invoked: Tue Mar 25 15:37:40 2025
+[0] Arguments: C:\QT\MaintenanceTool.exe, --manage-packages
+[23] Operations sanity check succeeded.
+[37] Using metadata cache from "C:/Users/82105/AppData/Local/cache\\qt-unified-windows-online"
+[37] Found 3502 cached items.
+[38] Reading Qt Account settings from disk: "C:/Users/82105/AppData/Roaming/Qt/qtaccount.ini"
+[39] Opensource installation detected: "C:/QT"
+[39] QtAccount information:
+[39] Login completed: false
+[39] Email: "a01050015766@gmail.com"
+[39] Total number of licenses: 0
+[39] Account type: 1
+[39] Language: ko
+[11613] Login completed to Qt Account: "a01050015766@gmail.com"
+[12988] Warning: No licenses found. Continuing open source installation.
+[12989] Saving licenses to file: "C:/Users/82105/AppData/Roaming/Qt/qtlicenses.ini"
+[12989] Saving Qt Account settings to file: "C:/Users/82105/AppData/Roaming/Qt/qtaccount.ini"
+[13429] "ì„¤ì¹˜ ì „ì œ ì¡°ê±´ì„ í™•ì¸í•˜ì˜€ìœ¼ë©° ì„¤ì¹˜ë¥¼ ì§„í–‰í•  ìˆ˜ ìˆìŠµë‹ˆë‹¤!" [ "success" ]
+[23487] ìµœì‹  ì—…ë°ì´íŠ¸ ì •ë³´ë¥¼ ê°€ì ¸ì˜¤ëŠ” ì¤‘...
+[24461] Warning: stream 31 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 3 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 39 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 35 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 7 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 33 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 23 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 11 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 19 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 43 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 47 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 13 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 37 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 17 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 25 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 5 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 27 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 41 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 15 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 45 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 9 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 1 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 29 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[24461] Warning: stream 21 finished with error: "ì—°ê²°ì´ ì¢…ë£Œë¨"
+[36096] Loaded from cache 138/182. Downloading remaining 44/182.
+[36096] ì›ê²© ì €ì¥ì†Œì—ì„œ ì •ë³´ë¥¼ ê²€ìƒ‰í•˜ëŠ” ì¤‘...
+[40509] ì›ê²© ì €ì¥ì†Œì—ì„œ ë©”íƒ€ ì •ë³´ ê²€ìƒ‰ ì¤‘...
+[44258] ë©”íƒ€ ì •ë³´ ì¶”ì¶œ ì¤‘...
+[44678] ë¡œì»¬ìºì‹œì— ìƒˆ í•­ëª© 44ê°œë¥¼ ì—…ë°ì´íŠ¸í•˜ëŠ” ì¤‘...
+[49274] êµ¬ì„±ìš”ì†Œ ìŠ¤í¬ë¦½íŠ¸ë¥¼ ë¶ˆëŸ¬ì˜¤ëŠ” ì¤‘...
+[50064] QtCreator installed version: 16.0.0-0-202503130731
+[108538] êµ¬ì„±ìš”ì†Œ ìŠ¤í¬ë¦½íŠ¸ë¥¼ ë¶ˆëŸ¬ì˜¤ëŠ” ì¤‘...
+[108572] ì¢…ì†ì„± ì—†ì´ ì„ íƒëœ êµ¬ì„±ìš”ì†Œ:
+qtcreator 
+ì¢…ì†ì„±ì„ í•´ê²°í•œ êµ¬ì„±ìš”ì†Œ:
+qt.tools.qtcreator_gui
+[108575] Installation space required: "887.98 MB" Temporary space required: "405.74 MB" Local repository size: "0.00 ë°”ì´íŠ¸"
+[108578] Cache and install directories are on the same volume. Volume mount point: "C:\\" Free space available: "36.65 GB"
+[110395] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Better_Shadow_Rendering.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[110431] Install size: 2 components
+[110454] ì„¤ì¹˜ ì¤€ë¹„ ì¤‘...
+[110455] íŒ¨í‚¤ì§€ ë‹¤ìš´ë¡œë“œ ì¤‘...
+[110456] êµ¬ì„±ìš”ì†Œ Qt Creator 16.0.0ìš© ì•„ì¹´ì´ë¸Œ "16.0.0-0-202503111335qtcreator.7z.sha1" ë‹¤ìš´ë¡œë“œ ì¤‘ì…ë‹ˆë‹¤.
+[112490] êµ¬ì„±ìš”ì†Œ Qt Creator 16.0.0ìš© ì•„ì¹´ì´ë¸Œ "16.0.0-0-202503111335qtcreator.7z" ë‹¤ìš´ë¡œë“œ ì¤‘ì…ë‹ˆë‹¤.
+[120397] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Better_Shadow_Rendering@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[130402] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Build_Optimized_Qt.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[140398] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Build_Optimized_Qt@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[150398] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Programmatic_IO.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[160394] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Programmatic_IO@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[170399] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_QtQuick_Vector_Image.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[180405] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_QtQuick_Vector_Image@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[190398] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_QtQuick_on_Desktop.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[200393] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_QtQuick_on_Desktop@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[210395] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Academy_Catalog_Banner.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[220393] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Academy_Catalog_Banner@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[230397] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Core.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[240405] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Core@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[250398] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_DS_with_Py.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[260401] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_DS_with_Py@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[270394] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_OAuth2.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[280394] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_OAuth2@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[290398] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Quick3D_XR.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[300394] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Quick3D_XR@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[310395] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Quick_Compiler_Stats.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[313055] êµ¬ì„±ìš”ì†Œ Qt Creator 16.0.0ìš© ì•„ì¹´ì´ë¸Œ "16.0.0-0-202503111335wininterrupt64.7z.sha1" ë‹¤ìš´ë¡œë“œ ì¤‘ì…ë‹ˆë‹¤.
+[320405] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Quick_Compiler_Stats@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[323887] archiveDownloadError : ë‹¤ìš´ë¡œë“œ ì˜¤ë¥˜ : http://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_qtcreator_gui/qt.tools.qtcreator_gui/16.0.0-0-202503111335wininterrupt64.7z ì•„ì¹´ì´ë¸Œë¥¼ ë‹¤ìš´ë¡œë“œí•  ìˆ˜ ì—†ìŒ: ì—°ê²°ì´ ì¢…ë£Œë¨ Retry|Cancel
+[330405] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Tools_for_Android_Studio.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[339648] êµ¬ì„±ìš”ì†Œ Qt Creator 16.0.0ìš© ì•„ì¹´ì´ë¸Œ "16.0.0-0-202503111335wininterrupt64.7z" ë‹¤ìš´ë¡œë“œ ì¤‘ì…ë‹ˆë‹¤.
+[340392] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Qt_Tools_for_Android_Studio@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[344790] êµ¬ì„±ìš”ì†Œ Qt Creator 16.0.0ìš© ì•„ì¹´ì´ë¸Œ "16.0.0-0-202503111335jom.7z.sha1" ë‹¤ìš´ë¡œë“œ ì¤‘ì…ë‹ˆë‹¤.
+[347855] êµ¬ì„±ìš”ì†Œ Qt Creator 16.0.0ìš© ì•„ì¹´ì´ë¸Œ "16.0.0-0-202503111335jom.7z" ë‹¤ìš´ë¡œë“œ ì¤‘ì…ë‹ˆë‹¤.
+[350400] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Better_Shadow_Rendering.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[356833] êµ¬ì„±ìš”ì†Œë“¤ì˜ ì••ì¶•í•´ì œë¥¼ ì¤€ë¹„í•©ë‹ˆë‹¤.
+[356853] backup qt.tools.qtcreator_gui concurrent operation: Extract
+[356853] 	- arguments: installer://qt.tools.qtcreator_gui/16.0.0-0-202503111335jom.7z, C:/QT/Tools/QtCreator/bin/jom
+[356853] Started
+[356853] backup qt.tools.qtcreator_gui concurrent operation: Extract
+[356853] 	- arguments: installer://qt.tools.qtcreator_gui/16.0.0-0-202503111335wininterrupt64.7z, C:/QT/Tools/QtCreator
+[356853] Started
+[356853] backup qt.tools.qtcreator_gui concurrent operation: Extract
+[356853] 	- arguments: installer://qt.tools.qtcreator_gui/16.0.0-0-202503111335qtcreator.7z, C:/QT/Tools/QtCreator
+[356853] Started
+[357153] perform qt.tools.qtcreator_gui concurrent operation: Extract
+[357153] 	- arguments: installer://qt.tools.qtcreator_gui/16.0.0-0-202503111335qtcreator.7z, C:/QT/Tools/QtCreator
+[357153] Started
+[357153] perform qt.tools.qtcreator_gui concurrent operation: Extract
+[357153] 	- arguments: installer://qt.tools.qtcreator_gui/16.0.0-0-202503111335jom.7z, C:/QT/Tools/QtCreator/bin/jom
+[357153] Started
+[357153] perform qt.tools.qtcreator_gui concurrent operation: Extract
+[357153] 	- arguments: installer://qt.tools.qtcreator_gui/16.0.0-0-202503111335wininterrupt64.7z, C:/QT/Tools/QtCreator
+[357153] Started
+[360402] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Better_Shadow_Rendering@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[370398] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Build_Optimized_Qt.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[380404] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Build_Optimized_Qt@2x.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[390392] Warning: Failed to load image 'C:/Users/82105/AppData/Local/Temp/QtProductImageEyKBda/1920x1080_Programmatic_IO.png' : ì§€ì›í•˜ì§€ ì•ŠëŠ” ê·¸ë¦¼ í˜•ì‹.
+[394623] êµ¬ì„±ìš”ì†Œ Qt Creator 16.0.0 ì„¤ì¹˜ ì¤‘
+[394626] backup qt.tools.qtcreator_gui operation: CreateShortcut
+[394626] 	- arguments: C:\QT\\Tools\QtCreator\bin\qtcreator.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt\Qt Creator 16.0.0 (Community).lnk, workingDirectory=C:/Users/82105
+[394626] Done
+[394631] perform qt.tools.qtcreator_gui operation: CreateShortcut
+[394631] 	- arguments: C:\QT\\Tools\QtCreator\bin\qtcreator.exe, C:\Users\82105\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Qt\Qt Creator 16.0.0 (Community).lnk
+[394779] Done
+[394779] backup qt.tools.qtcreator_gui operation: RegisterFileType
+[394779] 	- arguments: ui, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt UI file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,4, ProgId=QtProject.QtCreator.ui
+[394779] Done
+[394779] perform qt.tools.qtcreator_gui operation: RegisterFileType
+[394779] 	- arguments: ui, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt UI file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,4, ProgId=QtProject.QtCreator.ui
+[394795] Done
+[394795] backup qt.tools.qtcreator_gui operation: RegisterFileType
+[394795] 	- arguments: pro, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Project file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,5, ProgId=QtProject.QtCreator.pro
+[394795] Done
+[394796] perform qt.tools.qtcreator_gui operation: RegisterFileType
+[394796] 	- arguments: pro, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Project file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,5, ProgId=QtProject.QtCreator.pro
+[394808] Done
+[394808] backup qt.tools.qtcreator_gui operation: RegisterFileType
+[394808] 	- arguments: pri, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Project Include file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,6, ProgId=QtProject.QtCreator.pri
+[394808] Done
+[394808] perform qt.tools.qtcreator_gui operation: RegisterFileType
+[394808] 	- arguments: pri, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Project Include file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,6, ProgId=QtProject.QtCreator.pri
+[394819] Done
+[394820] backup qt.tools.qtcreator_gui operation: RegisterFileType
+[394820] 	- arguments: qbs, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qbs Project file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,5, ProgId=QtProject.QtCreator.qbs
+[394820] Done
+[394821] perform qt.tools.qtcreator_gui operation: RegisterFileType
+[394821] 	- arguments: qbs, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qbs Project file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,5, ProgId=QtProject.QtCreator.qbs
+[394831] Done
+[394832] backup qt.tools.qtcreator_gui operation: RegisterFileType
+[394832] 	- arguments: qs, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Script file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,0, ProgId=QtProject.QtCreator.qs
+[394832] Done
+[394832] perform qt.tools.qtcreator_gui operation: RegisterFileType
+[394832] 	- arguments: qs, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Script file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,0, ProgId=QtProject.QtCreator.qs
+[394842] Done
+[394843] backup qt.tools.qtcreator_gui operation: RegisterFileType
+[394843] 	- arguments: qml, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Quick Markup language file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,7, ProgId=QtProject.QtCreator.qml
+[394843] Done
+[394843] perform qt.tools.qtcreator_gui operation: RegisterFileType
+[394843] 	- arguments: qml, C:\QT\\Tools\QtCreator\bin\qtcreator.exe -client "%1", Qt Quick Markup language file, text/plain, C:\QT\\Tools\QtCreator\bin\qtcreator.exe,7, ProgId=QtProject.QtCreator.qml
+[394854] Done
+[394876] ì—…ë°ì´íŠ¸ê°€ ì™„ë£Œë˜ì—ˆìŠµë‹ˆë‹¤!
+[515416] Maintenance tool hard restart: false.
+************************************* Invoked: Thu Mar 27 13:59:09 2025
+************************************* Invoked: Thu Mar 27 13:59:27 2025
+************************************* Invoked: Thu Apr 3 16:04:22 2025
+************************************* Invoked: Thu Apr 3 16:04:43 2025
+************************************* Invoked: Thu Apr 10 00:05:01 2025
+************************************* Invoked: Thu Apr 10 00:05:14 2025
+************************************* Invoked: Sat Apr 19 21:55:34 2025
+************************************* Invoked: Sat Apr 19 21:55:47 2025
+************************************* Invoked: Tue Apr 29 15:47:31 2025
+************************************* Invoked: Tue Apr 29 15:47:54 2025
+************************************* Invoked: Thu May 1 16:59:41 2025
+************************************* Invoked: Thu May 1 17:00:04 2025
+************************************* Invoked: Mon May 12 02:07:00 2025
+************************************* Invoked: Mon May 12 02:07:11 2025
+************************************* Invoked: Tue May 20 15:13:14 2025
+************************************* Invoked: Tue May 20 15:13:46 2025
+************************************* Invoked: Tue May 27 15:34:12 2025
+************************************* Invoked: Tue May 27 16:44:19 2025
+************************************* Invoked: Tue May 27 16:44:42 2025
+************************************* Invoked: Thu Jun 5 17:07:11 2025
+************************************* Invoked: Thu Jun 5 17:07:12 2025
+************************************* Invoked: Thu Jun 5 19:04:06 2025
+************************************* Invoked: Thu Jun 5 19:04:20 2025
+************************************* Invoked: Tue Jun 10 23:43:37 2025
+************************************* Invoked: Wed Jun 11 00:13:16 2025
+************************************* Invoked: Wed Jun 11 01:13:17 2025
+************************************* Invoked: Wed Jun 11 02:13:15 2025
+************************************* Invoked: Wed Jun 11 03:13:05 2025
+************************************* Invoked: Wed Jun 11 12:09:02 2025
+************************************* Invoked: Wed Jun 11 12:09:17 2025
+************************************* Invoked: Mon Oct 13 19:43:50 2025
+************************************* Invoked: Mon Oct 13 19:44:03 2025
+************************************* Invoked: Wed Jan 7 12:30:07 2026
+************************************* Invoked: Wed Jan 7 12:30:38 2026
